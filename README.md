@@ -245,11 +245,7 @@ jupyter
 
 ---
 
-## 📄 Lisans
 
-Bu proje [MIT Lisansı](LICENSE) kapsamındadır.
-
----
 
 <div align="center">
 
